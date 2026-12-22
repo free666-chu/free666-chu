@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" fill="none" role="img" aria-label="free666-chu">
-  <line x1="80" y1="0.5" x2="1120" y2="0.5" stroke="#FFFFFF" stroke-opacity="0.09"/>
-  <text x="80" y="52" font-family="'SF Mono','JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="2.8" fill="#5C636D">© 2026  FREE666-CHU</text>
-  <text x="1120" y="52" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="2.8" fill="#5C636D">DO LESS · AUTOMATE MORE</text>
-  <rect x="598" y="47" width="4" height="4" fill="#D9A441" fill-opacity="0.7"/>
+  <line x1="22" y1="0.5" x2="1178" y2="0.5" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <g stroke="#D9A441" stroke-opacity="0.3">
+    <line x1="560" y1="0" x2="560" y2="8"/>
+    <line x1="640" y1="0" x2="640" y2="8"/>
+  </g>
+  <text x="22" y="46" font-family="'SF Mono','JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="2.8" fill="#5C636D">© 2026  FREE666-CHU</text>
+  <circle cx="188" cy="42" r="2.4" fill="#D9A441" fill-opacity="0.8"/>
+  <text x="1178" y="46" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Consolas,monospace" font-size="11" letter-spacing="2.8" fill="#5C636D">SIGNAL STABLE · DO LESS · AUTOMATE MORE</text>
+  <text x="600" y="78" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Consolas,monospace" font-size="8.5" letter-spacing="3.4" fill="#3A4048">UPLINK 0x2F · CHANNEL 07 · NO TEMPLATE</text>
 </svg>
