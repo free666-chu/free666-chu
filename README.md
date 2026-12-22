@@ -28,6 +28,8 @@
 | [**chaoxinxuetong**](https://github.com/free666-chu/chaoxinxuetong) | 学习通课程任务自动化，把点击交给程序 | Python |
 | [**kali-beginner-notes**](https://github.com/free666-chu/kali-beginner-notes) | 渗透工具控制面板，把复杂命令简化成可点按的操作 | Python |
 
+<p align="center"><sub>SYS.STATUS :: ONLINE&nbsp; ·&nbsp; NODES 02&nbsp; ·&nbsp; BUILD 2026.12</sub></p>
+
 ## 04 / 工具
 
 <p>
