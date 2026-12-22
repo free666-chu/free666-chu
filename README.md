@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/free666-chu"><img src="https://img.shields.io/badge/GitHub-free666--chu-14171D?style=flat-square&labelColor=0B0C11&logo=github&logoColor=D9A441" alt="GitHub" /></a>
-  <a href="mailto:your-mail@example.com"><img src="https://img.shields.io/badge/Email-写信给我-14171D?style=flat-square&labelColor=0B0C11&logo=maildotru&logoColor=D9A441" alt="Email" /></a>
+  <a href="mailto:3606532829@qq.com"><img src="https://img.shields.io/badge/Email-写信给我-14171D?style=flat-square&labelColor=0B0C11&logo=maildotru&logoColor=D9A441" alt="Email" /></a>
 </p>
 
 ## 01 / 关于
@@ -43,7 +43,7 @@
 ## 05 / 联系
 
 - GitHub · [@free666-chu](https://github.com/free666-chu)
-- 邮箱 · 换成你的邮箱（同时改上面那个徽章链接）
+- 邮箱 · [3606532829@qq.com](mailto:3606532829@qq.com)
 
 <br />
 
