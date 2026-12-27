@@ -1,4 +1,4 @@
-<p align="center"><img src="hero.svg" width="100%" alt="free666-chu — 把重复的事，交给程序" /></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/free666-chu/free666-chu@main/hero.svg" width="100%" alt="free666-chu — 把重复的事，交给程序" /></p>
 
 <div align="center">
   <br/>
