@@ -3,7 +3,8 @@
 <div align="center">
   <br/>
   <a href="https://github.com/free666-chu"><img src="https://img.shields.io/badge/GitHub-free666--chu-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-  <a href="mailto:3606532829@qq.com"><img src="https://img.shields.io/badge/Email-写信给我-181717?style=flat-square&logo=minutemailer&logoColor=white" alt="Email" /></a>
+  <a href="mailto:3606532829@qq.com"><img src="https://img.shields.io/badge/Email-3606532829%40qq.com-181717?style=flat-square&logo=minutemailer&logoColor=white" alt="QQ 邮箱" /></a>
+  <a href="mailto:chujiagang@outlook.com"><img src="https://img.shields.io/badge/Email-chujiagang%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Outlook 邮箱" /></a>
 </div>
 
 <br/>
@@ -57,7 +58,7 @@
 ### 04 / 联系 (Contact)
 
 * **GitHub:** [@free666-chu](https://github.com/free666-chu)
-* **Email:** [3606532829@qq.com](mailto:3606532829@qq.com)
+* **Email:** [3606532829@qq.com](mailto:3606532829@qq.com) · [chujiagang@outlook.com](mailto:chujiagang@outlook.com)
 
 <br/>
 
