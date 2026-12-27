@@ -116,7 +116,7 @@ def build_table(repos):
         rows.append(f"*表里放前 {MAX_ROWS} 个，其余 {len(repos) - MAX_ROWS} 个在 [仓库列表](https://github.com/{USER}?tab=repositories) 里。*")
     stamp = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
     rows.append("")
-    rows.append(f"<sub>列表由仓库自动生成，覆盖于 {stamp}（北京时间）；新仓库推上去后最迟 3 小时出现。</sub>")
+    rows.append(f"<sub>列表由仓库自动生成，覆盖于 {stamp}（北京时间）；新仓库推上去后最迟 1 小时出现。</sub>")
     return "\n".join(rows)
 
 

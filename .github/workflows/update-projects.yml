@@ -2,8 +2,8 @@ name: 更新主页项目列表
 
 on:
   schedule:
-    # 每 3 小时跑一次；新仓库推送后最迟 3 小时会出现在主页
-    - cron: "17 */3 * * *"
+    # 每小时跑一次；新仓库推上去后最迟 1 小时会出现在主页
+    - cron: "7 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
