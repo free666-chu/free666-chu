@@ -13,7 +13,7 @@
 
 **2026 级 · 数据科学与大数据技术 · 安徽工业大学微数学院**
 
-<p align="center"><img src="https://raw.githubusercontent.com/free666-chu/free666-chu/main/fig05-dragon.jpg" width="100%" alt="红龙与少年插画" /></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/free666-chu/free666-chu@main/fig05-dragon.jpg" width="100%" alt="红龙与少年插画" /></p>
 
 建仓库的动机很土：一件事要我做第二遍，我就想把它写成脚本。脚本攒多了，又开始琢磨怎么让它们自己排队、自己跑、跑完自己汇报。现在主要在这三块上折腾：
 
