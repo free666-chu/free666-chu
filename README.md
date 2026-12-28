@@ -38,9 +38,9 @@
 | **[xuexitong-assistant](https://github.com/free666-chu/xuexitong-assistant)** | 把学习通的课表、课程进度、作业和考试截止时间抓成一份 JSON，给别的程序直接调用。 | `Python` | 今天 |
 | **[dreamspace-task-module](https://github.com/free666-chu/dreamspace-task-module)** | 把到梦空间「我报名的」「我关注的」活动抓成统一 JSON：含学分、报名时间与距开始报名倒计时，供其它程序直接调用。 | `Python` | 今天 |
 | **[xuexitong-auto-script](https://github.com/free666-chu/xuexitong-auto-script)** | 学习通课程任务自动化脚本，将重复的页面交互交给程序处理。 | `—` | 2 天前 |
-| **[kali-beginner-notes](https://github.com/free666-chu/kali-beginner-notes)** | 渗透测试常用工具可视化控制面板，把复杂的命令行操作简化为可点击面板。 | `Python` | 23 天前 |
+| **[kali-beginner-notes](https://github.com/free666-chu/kali-beginner-notes)** | 渗透测试常用工具可视化控制面板，把复杂的命令行操作简化为可点击面板。 | `Python` | 24 天前 |
 
-<sub>列表由仓库自动生成，覆盖于 2026-12-28 09:37（北京时间）；新仓库推上去后最迟 1 小时出现。</sub>
+<sub>列表由仓库自动生成，覆盖于 2026-12-28 10:47（北京时间）；新仓库推上去后最迟 1 小时出现。</sub>
 <!-- PROJECTS:END -->
 
 ---
