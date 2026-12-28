@@ -40,7 +40,7 @@
 | **[xuexitong-auto-script](https://github.com/free666-chu/xuexitong-auto-script)** | 学习通课程任务自动化脚本，将重复的页面交互交给程序处理。 | `—` | 3 天前 |
 | **[kali-beginner-notes](https://github.com/free666-chu/kali-beginner-notes)** | 渗透测试常用工具可视化控制面板，把复杂的命令行操作简化为可点击面板。 | `Python` | 24 天前 |
 
-<sub>列表由仓库自动生成，覆盖于 2026-12-28 16:13（北京时间）；新仓库推上去后最迟 1 小时出现。</sub>
+<sub>列表由仓库自动生成，覆盖于 2026-12-28 19:13（北京时间）；新仓库推上去后最迟 1 小时出现。</sub>
 <!-- PROJECTS:END -->
 
 ---
