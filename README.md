@@ -32,7 +32,7 @@
 <!-- PROJECTS:START -->
 | 仓库 | 一句简介 | 语言 | 最近推送 |
 | :--- | :--- | :--- | :--- |
-| **[hotvault](https://github.com/free666-chu/hotvault)** | 本地运行的热点采集归档翻译台：Scrapling 抓页面、ArchiveBox 存 WARC 快照、LinguaHaru 译成简体中文，按日期与主题分「原版/翻译版」归档，接 DeepSeek 自动分类打标签。 | `Python` | 今天 |
+| **[hotvault](https://github.com/free666-chu/hotvault)** | 本地运行的热点采集归档翻译台：Scrapling 抓页面、ArchiveBox 存 WARC 快照、Argos+CTranslate2 全离线译成简体中文，按日期与主题分「原版/翻译版」归档。 | `Python` | 今天 |
 | **[swarm-dispatch](https://github.com/free666-chu/swarm-dispatch)** | 本机多智能体编排系统：需求拆成任务图、多 Agent 并行、交叉评审投票、断点续跑；v1.2 的 Harness 模式由架构师拆模块、独立引擎并行干活、集成任务收尾。 | `Python` | 今天 |
 | **[campus-assistant](https://github.com/free666-chu/campus-assistant)** | 把学习通和到梦空间的采集结果接到同一个端口：课表、课程进度、作业考试、活动报名合成一份 JSON，再配一个手机加到主屏幕就能用的网页界面（附安卓原生 WebView 工程）。 | `Python` | 今天 |
 | **[xuexitong-assistant](https://github.com/free666-chu/xuexitong-assistant)** | 把学习通的课表、课程进度、作业和考试截止时间抓成一份 JSON，给别的程序直接调用。 | `Python` | 今天 |
@@ -40,7 +40,7 @@
 | **[xuexitong-auto-script](https://github.com/free666-chu/xuexitong-auto-script)** | 学习通课程任务自动化脚本，将重复的页面交互交给程序处理。 | `—` | 2 天前 |
 | **[kali-beginner-notes](https://github.com/free666-chu/kali-beginner-notes)** | 渗透测试常用工具可视化控制面板，把复杂的命令行操作简化为可点击面板。 | `Python` | 23 天前 |
 
-<sub>列表由仓库自动生成，覆盖于 2026-12-28 08:58（北京时间）；新仓库推上去后最迟 1 小时出现。</sub>
+<sub>列表由仓库自动生成，覆盖于 2026-12-28 09:37（北京时间）；新仓库推上去后最迟 1 小时出现。</sub>
 <!-- PROJECTS:END -->
 
 ---
