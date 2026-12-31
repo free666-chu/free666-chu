@@ -37,10 +37,10 @@
 | **[campus-assistant](https://github.com/free666-chu/campus-assistant)** | 把学习通和到梦空间的采集结果接到同一个端口：课表、课程进度、作业考试、活动报名合成一份 JSON，再配一个手机加到主屏幕就能用的网页界面（附安卓原生 WebView 工程）。 | `Python` | 3 天前 |
 | **[xuexitong-assistant](https://github.com/free666-chu/xuexitong-assistant)** | 把学习通的课表、课程进度、作业和考试截止时间抓成一份 JSON，给别的程序直接调用。 | `Python` | 3 天前 |
 | **[dreamspace-task-module](https://github.com/free666-chu/dreamspace-task-module)** | 把到梦空间「我报名的」「我关注的」活动抓成统一 JSON：含学分、报名时间与距开始报名倒计时，供其它程序直接调用。 | `Python` | 3 天前 |
-| **[xuexitong-auto-script](https://github.com/free666-chu/xuexitong-auto-script)** | 学习通课程任务自动化脚本，将重复的页面交互交给程序处理。 | `—` | 5 天前 |
-| **[kali-beginner-notes](https://github.com/free666-chu/kali-beginner-notes)** | 渗透测试常用工具可视化控制面板，把复杂的命令行操作简化为可点击面板。 | `Python` | 26 天前 |
+| **[xuexitong-auto-script](https://github.com/free666-chu/xuexitong-auto-script)** | 学习通课程任务自动化脚本，将重复的页面交互交给程序处理。 | `—` | 6 天前 |
+| **[kali-beginner-notes](https://github.com/free666-chu/kali-beginner-notes)** | 渗透测试常用工具可视化控制面板，把复杂的命令行操作简化为可点击面板。 | `Python` | 27 天前 |
 
-<sub>列表由仓库自动生成，覆盖于 2026-12-31 08:26（北京时间）；新仓库推上去后最迟 1 小时出现。</sub>
+<sub>列表由仓库自动生成，覆盖于 2026-12-31 15:54（北京时间）；新仓库推上去后最迟 1 小时出现。</sub>
 <!-- PROJECTS:END -->
 
 ---
